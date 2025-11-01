@@ -3,8 +3,10 @@
   "license": "BSL",
   "private": true,
   "scripts": {
-    "dev": "figma-build --typecheck --watch",
-    "build": "figma-build --typecheck --minify",
+    "dev": "plugma dev",
+    "build": "plugma build",
+    "preview": "plugma preview",
+    "release": "plugma release",
     "schema": "pnpm schema-gen && pnpm schema-val",
     "schema-temp": "ajv --help",
     "schema-gen": "typescript-json-schema tsconfig.json ProjectSettings --out ./src/interface/schemas/schema.json --ignoreErrors",
@@ -32,7 +34,7 @@
       "vscode"
     ],
     "main": "src/main.ts",
-    "ui": "src/ui.tsx"
+    "ui": "src/interface/figma/lib/render.tsx"
   },
   "dependencies": {
     "@create-figma-plugin/utilities": "^3.1.0",
@@ -68,14 +70,17 @@
   "devDependencies": {
     "@vscode/src": "https://github.com/microsoft/vscode.git",
     "@figma/plugin-typings": "latest",
+    "@vitejs/plugin-react": "^5.1.0",
     "@types/lodash": "^4.17.17",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "ajv-cli": "^5.0.0",
     "esbuild": "^0.20.2",
-    "figma-build": "workspace:*",
+    "plugma": "^2.0.0",
     "react-zoom-pan-pinch": "^3.7.0",
     "typescript": "^5.3.3",
-    "typescript-json-schema": "^0.63.0"
+    "typescript-json-schema": "^0.63.0",
+    "vite": "^7.0.0",
+    "vite-tsconfig-paths": "^5.1.4"
   }
 }

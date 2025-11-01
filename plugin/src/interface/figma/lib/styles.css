@@ -1,0 +1,6 @@
+@import "../css/base.css";
+@import "../../styles/default.css";
+@import "../../styles/plugin.css";
+@import "../../styles/editor.css";
+@import "../../styles/layer.css";
+@import "figma-kit/dist/styles.css";

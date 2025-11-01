@@ -1,10 +1,11 @@
-import '!../css/base.css';
-import {createRoot} from 'react-dom/client';
-import type {FunctionComponent, JSX} from 'react';
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
 
-export function render<P>(Plugin: FunctionComponent<P>) {
-  return (rootNode: HTMLElement, props: P & JSX.IntrinsicAttributes) => {
-    const root = createRoot(rootNode);
-    root.render(<Plugin {...props}/>);
-  }
-}
+import "./styles.css";
+import App from "./App";
+
+createRoot(document.getElementById("app")!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
