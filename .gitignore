@@ -3,6 +3,7 @@ build/
 .sonda/
 *.tsbuildinfo
 TODO.md
+dist/
 
 # Schemas
 schema.json

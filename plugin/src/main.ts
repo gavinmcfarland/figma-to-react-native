@@ -45,7 +45,7 @@ let isExpanded = false;
 // Don't specify position, let Figma handle it natively
 // Call with zero size to load dimensions from plugin
 if (!mode.isCodegen) {
-  // showUI({ width: 0, height: 0 });
+  showUI({ width: 0, height: 0 });
   figma.showUI(__html__, { width: 400, height: 400, themeColors: true });
 }
 
